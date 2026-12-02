@@ -1,4 +1,4 @@
-# Conversor de Unidades (Ejercicio 2)
+ Conversor de Unidades (Ejercicio 2)
 
 ## Descripción
 Aplicación de línea de comandos (CLI) en **Java** para convertir unidades básicas:
@@ -19,12 +19,6 @@ Aplicación de línea de comandos (CLI) en **Java** para convertir unidades bás
 - **Celsius a Fahrenheit:** `(celsius * 9 / 5) + 32`
 - **Kilogramos a libras:** `kg * 2.20462`
 - **Centímetros a pulgadas:** `cm / 2.54`
-
-## Requisitos
-- Java JDK instalado (probado con OpenJDK 25).
-
-## Instrucciones de Compilación y Ejecución
-Desde la raíz del proyecto:
 
 ```bash
 # Compilar
